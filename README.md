@@ -1,8 +1,8 @@
 ## Hi, I'm Daniel, a wannabe React Native developer.
 
-I started this app as a side project for helping a family member with his employees time & money tracking, and it's been in active use for about 3 months now.
+I started this app as a side project for helping a family member with his employees time & money tracking, and it's been in active use since 2024.
 
-The purpose of this app is to let an administrator manage his employees (add or delete employees), and to track the worked hours for each one in a simple and intuitive way. Below I've inserted a few screenshots from the app, do keep in mind that it is still under development and the design is not yet perfected.
+The purpose of this app is to let an administrator manage his employees (add or delete employees), and to track the worked hours and wages paid for each one in a simple and intuitive way. Below I've inserted a few screenshots from the app, do keep in mind that it is still under development and the design is not yet perfected.
 
 | The loading screen with a company logo as splash art | Main screen, where the user can see all to-date clocking entries, and filter them for ease of use |
 | :---: | :---: |
