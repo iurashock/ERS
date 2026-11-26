@@ -2,7 +2,10 @@
 
 I started this app as a side project for helping a family member with his employees time & money tracking, and it's been in active use since 2024.
 
-The purpose of this app is to let an administrator manage his employees (add or delete employees), and to track the worked hours and wages paid for each one in a simple and intuitive way. Below I've inserted a few screenshots from the app, do keep in mind that it is still under development and the design is not yet perfected.
+The purpose of this app is to let an administrator manage his employees (add or delete employees), and to track the worked hours and wages paid for each one in a simple and intuitive way. 
+It was designed in Figma, and built using React Native with Expo and JavaScript, React Redux store for state management, Async Storage for persistent data like employees list, working entries and wages paid, and XLSX for creating custom report spreadsheets populated with app data, multiple pages with filters for each employee and pre-built formulas for total worked hours, wages paid, etc.
+
+Below I've inserted a few screenshots from the app:
 
 | The loading screen with a company logo as splash art | Main screen, where the user can see all to-date clocking entries, and filter them for ease of use |
 | :---: | :---: |
