@@ -5,6 +5,12 @@ I started this app as a side project for helping a family member with his employ
 The purpose of this app is to let an administrator manage his employees (add or delete employees), and to track the worked hours and wages paid for each one in a simple and intuitive way. 
 It was designed in Figma, and built using React Native with Expo and JavaScript, React Redux store for state management, Async Storage for persistent data like employees list, working entries and wages paid, and XLSX for creating custom report spreadsheets populated with app data, multiple pages with filters for each employee and pre-built formulas for total worked hours, wages paid, etc.
 
+Planned updates (using feedback from production use) include:
+- adding cloud storage for safer storage and sync between devices.
+- possibility for setting up routines: automatically added predetermined worked hours daily for each employee, and the user only validating / editing the entry for easier/faster day-to-day usage.
+- adding accounts for each employee where they can track their hours, and an administrator able to supervise, validate their data and generate monthly statements.
+- adding a statistics page where current progress can be tracked in-app (pie charts style) without the need of report generation each time.
+
 Below I've inserted a few screenshots from the app:
 
 | The loading screen with a company logo as splash art | Main screen, where the user can see all to-date clocking entries, and filter them for ease of use |
